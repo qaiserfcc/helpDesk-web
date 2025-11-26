@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "HelpDesk",
+    "slug": "helpdesk",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "helpdesk",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F172A"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.qaiserfcc.helpdesk"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F172A"
+      },
+      "package": "com.qaiserfcc.helpdesk"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "CHANGE_ME"
+      }
+    }
+  }
+}

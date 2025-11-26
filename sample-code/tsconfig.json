@@ -1,0 +1,64 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "ESNext",
+    "jsx": "react-native",
+    "strict": true,
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "baseUrl": "./src",
+    "paths": {
+      "@/navigation/*": [
+        "navigation/*"
+      ],
+      "@/screens/*": [
+        "screens/*"
+      ],
+      "@/components/*": [
+        "components/*"
+      ],
+      "@/theme/*": [
+        "theme/*"
+      ],
+      "@/store/*": [
+        "store/*"
+      ],
+      "@/constants/*": [
+        "constants/*"
+      ],
+      "@/providers/*": [
+        "providers/*"
+      ],
+      "@/realtime/*": [
+        "realtime/*"
+      ],
+      "@/storage/*": [
+        "storage/*"
+      ],
+      "@/services/*": [
+        "services/*"
+      ],
+      "@/utils/*": [
+        "utils/*"
+      ],
+      "@/lib/*": [
+        "lib/*"
+      ],
+      "@/config/*": [
+        "config/*"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "App.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ],
+  "extends": "expo/tsconfig.base"
+}
